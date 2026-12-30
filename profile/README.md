@@ -3,11 +3,6 @@
 <img src="assets/banner.png" alt="Buildverse — we design and build digital products" width="100%" />
 ---
 
-## About
-
-Buildverse is a product studio. We take ideas from first sketch to shipped product — research, product design, engineering, and launch — with one rule: if it does not solve a real problem clearly, it does not ship.
-
-We work across consumer apps, SaaS platforms, web applications, browser extensions, developer tools, and AI-powered utilities. Small team, senior hands, no hand-offs into the void: the people who design it are the people who build it.
 
 ## What we build
 
