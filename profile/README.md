@@ -1,17 +1,6 @@
 <div align="center">
 
 <img src="assets/banner.png" alt="Buildverse — we design and build digital products" width="100%" />
-
-# Buildverse
-
-**We design and build digital products people actually enjoy using.**
-
-Apps · SaaS platforms · Web experiences · Developer tools
-
-[GitHub](https://github.com/Buildverse-Design)
-
-</div>
-
 ---
 
 ## About
