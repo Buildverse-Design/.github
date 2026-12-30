@@ -10,11 +10,6 @@
   <p>
     Building thoughtful digital products, modern software, and useful tools.
   </p>
-
-  <p>
-    <a href="https://github.com/Buildverse-Design">GitHub</a>
-  </p>
-
 </div>
 
 ---
