@@ -1,72 +1,118 @@
+
 <div align="center">
 
-<img src="assets/banner.png" alt="Buildverse — we design and build digital products" width="100%" />
+  <img src="assets/banner.png" alt="Buildverse — We design and build digital products" width="100%" />
+
+  <br />
+
+  <h3>We design. We build. We ship.</h3>
+
+  <p>
+    Building thoughtful digital products, modern software, and useful tools.
+  </p>
+
+  <p>
+    <a href="https://github.com/Buildverse-Design">GitHub</a>
+  </p>
+
+</div>
+
 ---
 
+## What We Build
 
-## What we build
+| Area | What That Means |
+|---|---|
+| **Mobile Apps** | Android and iOS products with native-feeling interfaces. |
+| **SaaS Platforms** | Multi-tenant products, dashboards, billing, and admin tooling. |
+| **Web Applications** | Fast, accessible marketing sites and product web apps. |
+| **Developer Tools** | SDKs, extensions, and workflow utilities. |
+| **Design Systems** | Component libraries and UI kits that keep products consistent. |
+| **AI Features** | Practical AI integrated into real workflows — not just demos. |
 
-| Area | What that means |
-| --- | --- |
-| **Mobile apps** | Android and iOS products with native-feeling interfaces |
-| **SaaS platforms** | Multi-tenant products, dashboards, billing, and admin tooling |
-| **Web applications** | Fast, accessible marketing sites and product web apps |
-| **Developer tools** | SDKs, extensions, and workflow utilities |
-| **Design systems** | Component libraries and UI kits that keep products consistent |
-| **AI features** | Practical AI inside real workflows — not demos |
+---
 
 ## Products
 
-| Product | What it is | Status |
-| --- | --- | --- |
-| **Souly** | A modern dating and genuine-connection app | In development |
-| **PivotCRM** | Lightweight, customisable CRM for freelancers and small teams | In development |
-| **NeuraText AI** | AI-assisted content creation and summarisation | In development |
-| **PixelKit UI** | Modular design system and component library for React / Next.js | In development |
-| **SnapFlow** | Visual workflow automation for everyday tasks | Exploring |
-| **ScriptKit** | Developer-first snippet manager with editor integration | Exploring |
-| **InsightDash** | Real-time analytics for SaaS and web products | Exploring |
-| **Pulse** | Website uptime and API status monitoring | Exploring |
+| Product | Description | Status |
+|---|---|---|
+| **Souly** | A modern dating app focused on genuine connections. | In Development |
+| **PivotCRM** | A lightweight, customisable CRM for freelancers and small teams. | In Development |
+| **NeuraText AI** | AI-assisted content creation and summarisation. | In Development |
+| **PixelKit UI** | A modular design system and component library for React and Next.js. | In Development |
+| **SnapFlow** | Visual workflow automation for everyday tasks. | Exploring |
+| **ScriptKit** | A developer-first snippet manager with editor integration. | Exploring |
+| **InsightDash** | Real-time analytics for SaaS and web products. | Exploring |
+| **Pulse** | Website uptime and API status monitoring. | Exploring |
 
-> Status labels are kept honest: a product is only marked *Live* or *Beta* once real users can use it.
+> **Transparency matters.** Products are only marked as Live or Beta once real users can actually use them.
 
-## How we work
+---
 
-1. **Understand first.** The problem, the user, and the smallest version worth shipping.
-2. **Design in the open.** Interfaces are reviewed as working screens, not static pictures.
-3. **Build small, ship early.** A real release beats a perfect plan.
-4. **Measure, then improve.** Decisions follow usage, not opinions.
+## How We Work
 
-## Principles
+**01 — Understand First**
 
-- **Simple** — no clutter, no noise. Every screen earns its place.
-- **Useful** — every feature solves a named problem.
-- **Beautiful** — design is the experience, not decoration added later.
-- **Honest** — real status, real numbers, no inflated claims.
+We start with the problem, the people experiencing it, and the smallest version worth building.
 
-## Tech stack
+**02 — Design in the Open**
 
-| Layer | Stack |
-| --- | --- |
-| **Languages** | TypeScript · JavaScript · Java · Python · Go · Dart · SQL · HTML/CSS |
-| **Frontend** | React · Next.js · Tailwind CSS |
-| **Backend** | Node.js · Express · Spring Boot · FastAPI · REST APIs |
-| **Mobile** | Flutter · React Native · Android |
-| **Data** | PostgreSQL · MongoDB · Supabase · Firebase · Redis |
-| **Tooling** | GitHub Actions · Docker · Figma · Vercel |
+We work with real, interactive screens instead of relying entirely on static mockups.
 
-## Open source
+**03 — Build Small, Ship Early**
 
-Public repositories here include our website and shared tooling. Most product work currently lives in private repositories while products are in development; we open-source pieces as they stabilise.
+We prioritise working software, practical iterations, and getting products into users' hands.
 
-## Contact
+**04 — Measure, Then Improve**
 
-- GitHub — [github.com/Buildverse-Design](https://github.com/Buildverse-Design)
+We use real usage and feedback to guide decisions and continuously improve the experience.
 
-Building something and want a product team that designs *and* ships? Write to us.
+---
+
+## Our Principles
+
+- **Simple** — No clutter, no unnecessary complexity. Every screen earns its place.
+- **Useful** — Every feature should solve a real, identifiable problem.
+- **Beautiful** — Design is part of the experience, not decoration added later.
+- **Honest** — Real progress, transparent product statuses, and no inflated claims.
+
+---
+
+## Tech Stack
+
+| Layer | Technologies |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Java, Python, Go, Dart, SQL, HTML, CSS |
+| **Frontend** | React, Next.js, Tailwind CSS |
+| **Backend** | Node.js, Express, Spring Boot, FastAPI, REST APIs |
+| **Mobile** | Flutter, React Native, Android |
+| **Databases & Storage** | PostgreSQL, MongoDB, Supabase, Firebase, Redis |
+| **Tools & Infrastructure** | GitHub Actions, Docker, Figma, Vercel |
+
+---
+
+## Open Source
+
+We believe in building and sharing useful software.
+
+Our public repositories include our website and shared development tools. Most product development currently happens in private repositories while our products are being built.
+
+As projects mature, we aim to open-source useful components, libraries, and tools that can benefit the wider developer community.
+
+---
+
+## Get in Touch
+
+Have an idea worth building? Interested in collaborating or exploring something together?
+
+We'd love to hear from you.
+
+**GitHub:** [@Buildverse-Design](https://github.com/Buildverse-Design)
 
 ---
 
 <div align="center">
-<sub>© Buildverse</sub>
+
+  <sub>© Buildverse. Built with intention.</sub>
+
 </div>
