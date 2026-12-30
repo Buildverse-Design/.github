@@ -33,7 +33,7 @@ Apps · SaaS platforms · Web experiences · Developer tools
 
 ## About
 
-Buildverse is an India-based product studio. We take ideas from first sketch to shipped product — research, product design, engineering, and launch — with one rule: if it does not solve a real problem clearly, it does not ship.
+Buildverse is a product studio. We take ideas from first sketch to shipped product — research, product design, engineering, and launch — with one rule: if it does not solve a real problem clearly, it does not ship.
 
 We work across consumer apps, SaaS platforms, web applications, browser extensions, developer tools, and AI-powered utilities. Small team, senior hands, no hand-offs into the void: the people who design it are the people who build it.
 
@@ -101,5 +101,5 @@ Building something and want a product team that designs *and* ships? Write to us
 ---
 
 <div align="center">
-<sub>© Buildverse · Designed and built in India</sub>
+<sub>© Buildverse</sub>
 </div>
